@@ -1,0 +1,20 @@
+{
+  "name": "rtm_mcp",
+  "package": "rtm-mcp",
+  "version": "1.0.0",
+  "title": "مكتبة rtm_mcp — مكتبة rtm_mcp للغة APL للغة APL",
+  "description": "مكتبة rtm_mcp للغة APL. كلمات عربية للغة APL تلف حزمة rtm_mcp.",
+  "entry": "rtm_mcp_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rtm-mcp"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rtm_mcp"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rtm_mcp"
+}
